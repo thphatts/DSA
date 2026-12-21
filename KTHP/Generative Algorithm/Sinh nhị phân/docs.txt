@@ -1,0 +1,6 @@
+Thuật toán sinh được sử dụng khi chúng ta có một tập hợp các cấu hình được sắp xếp theo một thứ tự xác định
+
+- Muốn xây dựng một thuật toán sinh cần xác định ba thành phần:
++ cấu hình đầu tiên
++ cấu hình cuối cùng
++ quy tắc chuyển từ cấu hình hiện tại sang cấu hình kế tiếp
