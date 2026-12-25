@@ -45,6 +45,10 @@ int main()
         vector<int> a;
         bool found = false;
         backtrack(a, n, k, 1, 0, s, found);
+        if (!found)
+        {
+            cout << "-1\n";
+        }
     }
     return 0;
 }
